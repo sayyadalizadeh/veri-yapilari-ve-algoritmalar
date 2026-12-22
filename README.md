@@ -19,11 +19,11 @@ Bu repository, Veri Yapıları ve Algoritmalar dersi kapsamında kullanılan haf
 | 5 | Özyineleme (Recursion) | [PDF sunumu](hafta-05/Hafta5_Ozyineleme_Recursion.pdf) |
 | 6 | Kuyruklar (Queue) | [PDF sunumu](hafta-06/Hafta6_Kuyruklar_Queues.pdf) |
 | 7 | Ağaçlar I | [PDF sunumu](hafta-07/Hafta7_Agaclar_I_Binary_Trees_ve_BST.pdf) |
-| 8 | Heap ve Öncelik Kuyrukları | [PDF sunumu](hafta-08/Hafta8_Heap_ve_Priority_Queues.pdf |
-| 9 | AVL Ağaçları | [PDF sunumu](hafta-09/Hafta9_AVL_Agaclari.pdf |
-| 10 | B-Trees | [PDF sunumu](hafta-10/Hafta10_BTrees.pdf |
-| 11 | Graflar I | [PDF sunumu](hafta-11/Hafta11_Graflar_I_DFS_BFS.pdf |
-| 12 | Graflar II | [PDF sunumu](hafta-12/Hafta12_Graflar_II_Prim_Dijkstra.pdf |
+| 8 | Heap ve Öncelik Kuyrukları | [PDF sunumu](hafta-08/Hafta8_Heap_ve_Priority_Queues.pdf) |
+| 9 | AVL Ağaçları | [PDF sunumu](hafta-09/Hafta9_AVL_Agaclari.pdf) |
+| 10 | B-Trees | [PDF sunumu](hafta-10/Hafta10_BTrees.pdf) |
+| 11 | Graflar I | [PDF sunumu](hafta-11/Hafta11_Graflar_I_DFS_BFS.pdf) |
+| 12 | Graflar II | [PDF sunumu](hafta-12/Hafta12_Graflar_II_Prim_Dijkstra.pdf) |
 | 13 | Sıralama Algoritmaları | Hazırlanıyor |
 | 14 | Arama ve Hashing | Hazırlanıyor |
 
